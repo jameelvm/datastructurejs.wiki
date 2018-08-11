@@ -29,5 +29,33 @@
 `size()//return number of elements in the queue`
 
  ## PriorityQueue
+`enqueue(element,priority) //Add a new item to the back of the queue based on the priority(chainable)`
+
+`dequeue()//Removes first element from the queue(chainable)`
+
+`front() //Returns first element from the queue`
+
+`isEmpty()//to check whether the queue is empty or not`
+
+`size()//return number of elements in the queue`
 
  ## LinkedList
+
+`append(element)` //Add a new item at the end
+
+`removeAt(position)` //remove item based on the position
+
+`size()` //length of the list
+
+`insert(position,element)` //insert element to a specified position
+
+`indexOf(element)` //return position or index of the element
+
+`remove(element)` //remove by element value
+
+`isEmpty()` //to check whether the list is empty or not
+
+
+`getHead()` //to return the get head node from the list
+
+`toString()` //string with all the elements appended
