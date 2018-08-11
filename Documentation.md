@@ -1,4 +1,13 @@
 # Javascript library for using common computer science data structures
+
+## How to use?
+You don't need to explictly create instance of the each datastructure class , instead just call like below. 
+
+ `var stackObj = Stack();`
+
+        stackObj.push(1).push(2);
+
+        stackObj.push(3);
  
  ## Stack
  ### Methods 
