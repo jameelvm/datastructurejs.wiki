@@ -122,7 +122,7 @@ You don't need to explictly create instance of the each datastructure class , in
 
 `difference(otherSet)` //This means that x (the element) exists in Set A and x does not exist in Set B
 
-`subset(otherSet)` //This means that for every x (element) that exists in Set A it also needs to exist in Set B
+`subset(otherSet) //This means that for every x (element) that exists in Set A it also needs to exist in Set B`
 
 `remove(value)` //to remove a value from the set
 
