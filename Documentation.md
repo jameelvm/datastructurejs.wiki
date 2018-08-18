@@ -69,7 +69,7 @@ You don't need to explictly create instance of the each datastructure class , in
 
 `toString()` //string with all the elements appended
 
-**Doubly Linked List**
+# **Doubly Linked List**
 `append(element)` //Add a new item at the end
 
 `removeAt(position)` //remove item based on the position
@@ -91,7 +91,7 @@ You don't need to explictly create instance of the each datastructure class , in
 
 `toString()` //string with all the elements appended
 
-**Circular Linked List**
+# **Circular Linked List**
 
 `insert(position,element)` //insert element to a specified position
 
@@ -111,7 +111,7 @@ You don't need to explictly create instance of the each datastructure class , in
 
 `toString()` //string with all the elements appended
 
-**Set**
+# **Set**
 
 `add(value)` //to add new value in to the set without duplicate
 
